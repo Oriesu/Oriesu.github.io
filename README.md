@@ -1,23 +1,29 @@
 # Política de privacidad de Wombo Combo
 
-Última actualización: 27 de noviembre de 2026
+Última actualización: 27 de noviembre de 2026.
 
-Wombo Combo es una aplicación de juegos de fiesta operada por Oriesu y destinada a personas de 18 años o más que hayan alcanzado la mayoría de edad en su jurisdicción. Algunas temáticas mencionan el alcohol o incluyen contenido sugerente.
+[Página de privacidad de Wombo Combo](https://wombocombo.netlify.app/privacidad/).
 
-## Datos de juego
+Javier Sánchez Martínez (Oriesu) desarrolla Wombo Combo para Android, iOS y web. El juego está destinado a personas mayores de edad. Algunas partidas contienen referencias al alcohol o contenido sugerente.
 
-Los nombres que introduces para jugar se guardan localmente en el dispositivo o navegador para que puedas volver a usarlos en el juego.
+## Datos de las partidas
 
-## Informes de errores
+La aplicación guarda en tu dispositivo o navegador los nombres que introduces, tus preferencias y el progreso de partidas y logros. Puedes usar apodos. En Android, la aplicación comparte con sus widgets los datos locales que necesitan para mostrar las partidas y reconocer los logros. Puedes borrar estos datos desde los ajustes de la aplicación o eliminando los datos del sitio en tu navegador.
 
-Cuando envías un informe, usamos la categoría, el texto que escribas, la fecha y los diagnósticos para investigar el problema. Los diagnósticos pueden incluir datos sobre la plataforma, el idioma, la pantalla y la configuración de la aplicación. Los informes enviados se almacenan en Supabase. También puedes copiar el informe para revisarlo antes de compartirlo.
+## Informes que decides enviar
+
+Si envías un informe, el servicio de Wombo Combo alojado en Supabase recibe la categoría, tu descripción, la fecha y los diagnósticos del juego. Según la pantalla, pueden incluir la plataforma, el idioma, ajustes, el estado del tablero o la frase que se mostraba. El desarrollador utiliza esa información para investigar el problema. Puedes copiar el informe para revisarlo. Evita incluir datos personales innecesarios.
+
+Los informes enviados se conservan por separado de los datos locales. Para solicitar acceso, corrección o eliminación, indica la fecha aproximada y la categoría para que el desarrollador pueda localizar el informe.
 
 ## Publicidad
 
-Wombo Combo puede mostrar anuncios. La versión web integra Google AdSense y la versión moderna de Android integra Google Mobile Ads. Al prestar sus servicios publicitarios, Google puede recibir información de la aplicación o el navegador, como la dirección IP, y usar cookies o identificadores según la plataforma y tus preferencias.
+La web integra Google AdSense y la versión moderna de Android integra Google Mobile Ads y herramientas de consentimiento. Al servir anuncios, Google y sus colaboradores pueden recibir información como la dirección IP y utilizar cookies o identificadores para medir y mostrar publicidad, limitar repeticiones, prevenir fraude y personalizar anuncios cuando esté permitido. Las opciones de consentimiento dependen de la plataforma y la región. Puedes gestionar las cookies y los datos del sitio en tu navegador. [Uso de datos por Google](https://policies.google.com/technologies/partner-sites?hl=es) · [Preferencias de anuncios](https://myadcenter.google.com/).
 
-Consulta [cómo usa Google los datos de sitios y aplicaciones asociados](https://policies.google.com/technologies/partner-sites?hl=es) y [los controles de publicidad de Google](https://myadcenter.google.com/).
+## Google Play Games
 
-## Contacto
+En Android, si inicias sesión en Play Games, la aplicación puede sincronizar el progreso y los desbloqueos de logros con tu cuenta de Google. Puedes gestionar tu perfil y los datos asociados desde Play Games. [Gestionar datos de Play Games](https://support.google.com/googleplay/answer/9130646?hl=es) · [Privacidad de Google](https://policies.google.com/privacy?hl=es).
 
-Para consultas sobre privacidad o solicitudes relacionadas con tus datos, escribe a [javiersanchezmartinez2006@gmail.com](mailto:javiersanchezmartinez2006@gmail.com).
+## Contacto y cambios
+
+Para ejercer tus derechos, consultar qué información contiene un informe o comunicar que un menor pudo enviar datos personales, escribe a [Javier Sánchez Martínez](mailto:javiersanchezmartinez2006@gmail.com). Los datos locales permanecen en tu dispositivo hasta que los borres. Esta política se actualizará si cambian las prácticas descritas. [Política en la web de Wombo Combo](https://wombocombo.netlify.app/privacidad/).
