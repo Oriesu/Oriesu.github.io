@@ -1,54 +1,54 @@
-# Política de privacidad de Wombo Combo
+# Wombo Combo Privacy Policy
 
-Última actualización: 27 de noviembre de 2026.
+Last updated: 27 November 2026.
 
-[Página de privacidad de Wombo Combo](https://wombocombo.netlify.app/privacidad/).
+[Wombo Combo privacy policy](https://wombocombo.netlify.app/privacidad/).
 
-## Responsable, ámbito y edad
+## Controller, scope and age
 
-Javier Sánchez Martínez (Oriesu) es el responsable del tratamiento de los datos personales que recibe para Wombo Combo. Esta política se aplica a Android (incluida Legacy), iOS y web. El juego está destinado a personas de 18 años o más que hayan alcanzado la mayoría de edad legal en su jurisdicción; contiene referencias al alcohol y temas sugerentes. No se pretende recabar información personal de menores. Si crees que un menor ha enviado datos personales, contacta con el responsable para localizar el informe y adoptar las medidas oportunas.
+Javier Sánchez Martínez (Oriesu) is the controller of personal data received for Wombo Combo. This policy covers Android (including Legacy), iOS and Web. The game is intended for adults aged 18 or older who have reached the legal age of majority in their jurisdiction. It contains references to alcohol and suggestive themes. Personal data from children is not intentionally collected. If you believe a child submitted personal data, contact the controller so the report can be located and appropriate action taken.
 
-## Datos locales y funcionamiento del juego
+## Local data and game operation
 
-Los nombres o apodos de jugadores, las preferencias (como idioma, apariencia y sonido), el progreso de las partidas y los logros se guardan en el dispositivo o navegador para permitir el funcionamiento del juego. En Android, los widgets comparten los datos locales necesarios con la aplicación. El sistema operativo puede incluir datos de la aplicación en sus copias de seguridad y restaurarlos al reinstalarla. Puedes usar apodos y borrar los datos desde los ajustes del dispositivo o del navegador; las copias de seguridad y el progreso sincronizado con servicios externos se gestionan por separado. Los datos locales no se envían automáticamente al desarrollador como parte de una partida ordinaria; algunos pueden incluirse en un informe que decidas enviar.
+Player names or nicknames, preferences such as language, appearance and sound, game progress and achievements are stored on your device or browser to operate the game. Android widgets share relevant local data with the app. Your operating system may back up app data and restore it after reinstallation. You can use nicknames and clear app or site data in your device or browser settings; backups and progress synchronised with external services are managed separately. Local game data is not automatically sent to the developer during ordinary gameplay, but some of it may be included in a report you choose to submit.
 
-## Informes voluntarios y contacto
+## Optional reports and contact
 
-Cuando envías un informe de traducción, funcionamiento u otro problema, el servicio alojado en Supabase recibe la categoría, descripción, fecha y diagnósticos. Estos pueden incluir plataforma, idioma, modo de compilación, volumen, dimensiones y escala de pantalla, fabricante, marca, modelo y versión de Android, además del estado de la partida o del texto mostrado según la pantalla. Puedes copiar y revisar el informe antes de enviarlo. No es obligatorio enviarlo para jugar. Evita incluir nombres reales, datos sensibles o información personal de terceros que no sea necesaria. Si contactas por correo electrónico, se tratarán tu dirección y el contenido de tu comunicación para responder.
+When you submit a translation, functionality or other problem report, the service hosted on Supabase receives its category, description, date and diagnostics. These may include platform, language, release mode, volume, screen dimensions and scaling, Android manufacturer, brand, model and operating system version, and depending on the screen, game state or displayed text. You can copy and review the report before submitting it. Reports are not required to play. Avoid including real names, sensitive information or unnecessary third-party personal data. If you contact the developer by email, your email address and message are processed to respond.
 
-## Finalidades y bases del tratamiento
+## Purposes and legal bases
 
-Los datos necesarios para las funciones del juego se utilizan para prestar el servicio solicitado. Los informes voluntarios y comunicaciones se utilizan para investigar incidencias, mejorar el funcionamiento y responder a solicitudes, sobre la base del interés legítimo en mantener y prestar soporte al servicio, cuando proceda. Los tratamientos publicitarios sujetos a consentimiento se realizarán conforme a las opciones de consentimiento aplicables. También podrán tratarse datos cuando sea necesario para cumplir obligaciones legales.
+Data needed for gameplay is used to provide the requested service. Optional reports and communications are used to investigate issues, improve operation and respond to requests, based where applicable on the legitimate interest in maintaining and supporting the service. Advertising processing that requires consent is subject to applicable consent choices. Data may also be processed when necessary to comply with legal obligations.
 
-## Publicidad y opciones de privacidad
+## Advertising and privacy choices
 
-La web integra Google AdSense y la versión moderna de Android integra Google Mobile Ads y las herramientas de consentimiento de Google. Android Legacy e iOS no integran estos servicios publicitarios. Cuando se sirven anuncios, Google y sus colaboradores pueden tratar identificadores publicitarios, cookies, dirección IP, información del dispositivo y datos de visualización o interacción para mostrar y medir publicidad, limitar repeticiones, prevenir fraude y personalizar anuncios cuando esté permitido. Las opciones de consentimiento dependen de la plataforma y región. Puedes gestionar las preferencias disponibles en la aplicación, los ajustes de privacidad y publicidad del dispositivo, las cookies del navegador y los controles de Google. Rechazar la personalización no implica necesariamente dejar de recibir publicidad.
+The website integrates Google AdSense and the modern Android app integrates Google Mobile Ads and Google's consent tools. Android Legacy and iOS do not integrate these advertising services. When ads are served, Google and its partners may process advertising identifiers, cookies, IP addresses, device information and ad impressions or interactions to deliver and measure ads, limit repetition, prevent fraud and personalise ads where permitted. Consent choices depend on your platform and region. You can manage available in-app preferences, device privacy and advertising settings, browser cookies and Google's controls. Declining personalisation does not necessarily mean ads will stop.
 
-- [Uso de datos de Google en sitios y aplicaciones asociados](https://policies.google.com/technologies/partner-sites?hl=es)
-- [Preferencias de publicidad de Google](https://myadcenter.google.com/)
-- [Política de privacidad de Google](https://policies.google.com/privacy?hl=es)
+- [How Google uses data from partner sites and apps](https://policies.google.com/technologies/partner-sites)
+- [Google advertising controls](https://myadcenter.google.com/)
+- [Google Privacy Policy](https://policies.google.com/privacy)
 
 ## Google Play Games
 
-Si utilizas Play Games en Android, el servicio puede sincronizar el progreso y desbloqueo de logros con tu cuenta de Google. El progreso también se guarda localmente. Google gestiona la cuenta y los datos de su servicio conforme a su política de privacidad. Puedes gestionar tu perfil, eliminar datos de Play Games o dejar de utilizar la sincronización. Borrar los datos locales no elimina necesariamente los logros ya sincronizados.
+If you use Play Games on Android, the service may synchronise achievement progress and unlocks with your Google account. Progress is also stored locally. Google manages its account and service data under its privacy policy. You can manage your profile, delete Play Games data or stop using synchronisation. Clearing local data does not necessarily remove achievements already synchronised.
 
-- [Gestionar datos de Play Games](https://support.google.com/googleplay/answer/9130646?hl=es)
-- [Privacidad de Google](https://policies.google.com/privacy?hl=es)
+- [Manage Play Games data](https://support.google.com/googleplay/answer/9130646)
+- [Google Privacy Policy](https://policies.google.com/privacy)
 
-## Proveedores y destinatarios
+## Providers and recipients
 
-Supabase proporciona la infraestructura de recepción y almacenamiento de informes; Netlify aloja la web; Google proporciona los servicios publicitarios y Play Games descritos. Los proveedores de infraestructura pueden procesar información técnica de las conexiones, como direcciones IP y registros de servicio, para operar y proteger sus servicios. Los enlaces a servicios externos se rigen por sus propias políticas. Los tratamientos que impliquen transferencias internacionales deben respetar las garantías aplicables de la normativa de protección de datos; puedes solicitar información adicional al responsable sobre los proveedores y las transferencias.
+Supabase provides report receipt and storage infrastructure; Netlify hosts the website; Google provides the advertising and Play Games services described above. Infrastructure providers may process connection-related technical information such as IP addresses and service logs to operate and protect their services. External links are governed by the relevant services' own policies. International transfers must comply with applicable data protection safeguards; you may ask the controller for further information about providers and transfers.
 
-- [Privacidad de Supabase](https://supabase.com/privacy)
-- [Privacidad de Netlify](https://www.netlify.com/privacy/)
+- [Supabase Privacy Policy](https://supabase.com/privacy)
+- [Netlify Privacy Policy](https://www.netlify.com/privacy/)
 
-## Conservación y seguridad
+## Retention and security
 
-Los datos locales se conservan hasta que se borren, sin perjuicio de copias de seguridad externas. Los informes y las comunicaciones se conservan durante el tiempo necesario para investigar y gestionar la incidencia o solicitud y, cuando proceda, atender obligaciones legales. Los informes se almacenan por separado de los datos locales. El código del servicio incluye validaciones y límites de envío para reducir abusos. Se adoptan medidas razonables de seguridad, pero ningún sistema puede garantizar una protección absoluta. Evita introducir información personal innecesaria.
+Local data persists until cleared, subject to external backups. Reports and communications are retained as long as necessary to investigate and manage the issue or request and, where applicable, meet legal obligations. Reports are stored separately from local data. The service code includes validation and submission limits to reduce abuse. Reasonable security measures are used, but no system can guarantee absolute protection. Avoid entering unnecessary personal information.
 
-## Derechos, contacto y cambios
+## Rights, contact and changes
 
-Cuando resulte aplicable, puedes solicitar acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad de tus datos, y retirar tu consentimiento sin afectar al tratamiento anterior. Puedes reclamar ante la Agencia Española de Protección de Datos u otra autoridad competente. Para localizar un informe, indica la fecha aproximada y la categoría, sin aportar más datos de los necesarios. Escribe al responsable para ejercer tus derechos o realizar consultas. Esta política se actualizará cuando cambien las prácticas descritas.
+Where applicable, you may request access, rectification, erasure, restriction, objection and portability of personal data, and withdraw consent without affecting prior lawful processing. You may lodge a complaint with the Spanish Data Protection Agency or another competent authority. To help locate a report, provide its approximate date and category without supplying unnecessary personal data. Email the controller to exercise your rights or ask questions. This policy will be updated when the described practices change.
 
-- [Contactar con el responsable](mailto:javiersanchezmartinez2006@gmail.com)
-- [Agencia Española de Protección de Datos](https://www.aepd.es/)
+- [Email the controller](mailto:javiersanchezmartinez2006@gmail.com)
+- [Spanish Data Protection Agency](https://www.aepd.es/)
