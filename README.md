@@ -1,56 +1,23 @@
-# Política de Privacidad de Wombo Combo
+# Política de privacidad de Wombo Combo
 
-Última actualización:  31 de octubre de 2025
+Última actualización: 27 de noviembre de 2026
 
-Bienvenido a Wombo Combo (la "Aplicación"), operada por Oriesu (en adelante, "nosotros", "nuestro").
+Wombo Combo es una aplicación de juegos de fiesta operada por Oriesu y destinada a personas de 18 años o más que hayan alcanzado la mayoría de edad en su jurisdicción. Algunas temáticas mencionan el alcohol o incluyen contenido sugerente.
 
-Nos tomamos en serio tu privacidad. Esta Política de Privacidad explica qué información recopilamos y cómo la usamos.
+## Datos de juego
 
-Consentimiento y Límite de Edad
-Nuestra Aplicación está destinada exclusivamente a usuarios mayores de 18 años (o la mayoría de edad legal en su jurisdicción). Al descargar y utilizar esta Aplicación, usted declara y garantiza que cumple con este requisito de edad.
+Los nombres que introduces para jugar se guardan localmente en el dispositivo o navegador para que puedas volver a usarlos en el juego.
 
-La Aplicación contiene temáticas para adultos, incluyendo referencias al consumo de alcohol y temas sugerentes. No recopilamos intencionadamente información personal de menores de 18 años.
+## Informes de errores
 
-Información que Recopilamos
-Recopilamos información de dos maneras:
+Cuando envías un informe, usamos la categoría, el texto que escribas, la fecha y los diagnósticos para investigar el problema. Los diagnósticos pueden incluir datos sobre la plataforma, el idioma, la pantalla y la configuración de la aplicación. Los informes enviados se almacenan en Supabase. También puedes copiar el informe para revisarlo antes de compartirlo.
 
-1. Información que usted proporciona:
+## Publicidad
 
-Nombres de Jugadores: La Aplicación le permite introducir nombres de jugadores para su uso durante la partida. Esta información se almacena únicamente de forma local en su dispositivo y no se transmite, almacena ni comparte con nosotros.
+Wombo Combo puede mostrar anuncios. La versión web integra Google AdSense y la versión moderna de Android integra Google Mobile Ads. Al prestar sus servicios publicitarios, Google puede recibir información de la aplicación o el navegador, como la dirección IP, y usar cookies o identificadores según la plataforma y tus preferencias.
 
-2. Información potencialmente recopilada automáticamente (a través de socios publicitarios):
+Consulta [cómo usa Google los datos de sitios y aplicaciones asociados](https://policies.google.com/technologies/partner-sites?hl=es) y [los controles de publicidad de Google](https://myadcenter.google.com/).
 
-Datos de Uso y del Dispositivo: No recopilamos información sobre cómo interactúa con nuestra aplicación y sobre el dispositivo que utiliza.
+## Contacto
 
-Proveedores de Publicidad (Monetización)
-Nuestra Aplicación es gratuita y se puede financiar mediante la visualización de anuncios. Para ello, nos asociaríamos con Unity Ads (un servicio de Unity Technologies).
-
-En caso de utilizar Unity Ads, esta puede recopilar y utilizar datos para proporcionar anuncios personalizados y relevantes para usted. Esta información puede incluir:
-
-Identificadores del dispositivo (como el IDFA en iOS o el ID de publicidad de Google en Android).
-
-Dirección IP (que puede usarse para estimar su ubicación geográfica general).
-
-Información del dispositivo (como el tipo, sistema operativo y versión).
-
-Datos sobre los anuncios que ha visto y cómo ha interactuado con ellos.
-
-Para obtener más información sobre cómo Unity Ads maneja sus datos, por favor, revise su política de privacidad:
-
-Política de Privacidad de Unity: https://unity.com/legal/privacy-policy
-
-Sus Derechos y Opciones (Opt-Out)
-Usted tiene control sobre el uso de sus datos para publicidad personalizada:
-
-En iOS (ATT): En dispositivos con iOS 14.5 o superior, le solicitaremos su permiso (a través del pop-up de App Tracking Transparency) antes de recopilar o rastrear sus datos para fines publicitarios.
-
-En Android: Puede limitar el seguimiento de anuncios restableciendo su ID de publicidad o activando la opción "Inhabilitar personalización de anuncios" en los Ajustes de Google de su dispositivo.
-
-Seguridad
-Tomamos medidas razonables para proteger la información que se procesa a través de nuestra Aplicación. Sin embargo, ningún sistema de seguridad es impenetrable.
-
-Cambios a esta Política
-Podemos actualizar esta Política de Privacidad ocasionalmente.
-
-Contacto
-Si tiene alguna pregunta sobre esta Política de Privacidad, puede contactarnos en: javiersanchezmartinez2006@gmail.com
+Para consultas sobre privacidad o solicitudes relacionadas con tus datos, escribe a [javiersanchezmartinez2006@gmail.com](mailto:javiersanchezmartinez2006@gmail.com).
