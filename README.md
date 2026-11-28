@@ -22,7 +22,7 @@ Data needed for gameplay is used to provide the requested service. Optional repo
 
 ## Advertising and privacy choices
 
-The website integrates Google AdSense and the modern Android app integrates Google Mobile Ads and Google's consent tools. Android Legacy and iOS do not integrate these advertising services. When ads are served, Google and its partners may process advertising identifiers, cookies, IP addresses, device information and ad impressions or interactions to deliver and measure ads, limit repetition, prevent fraud and personalise ads where permitted. Consent choices depend on your platform and region. You can manage available in-app preferences, device privacy and advertising settings, browser cookies and Google's controls. Declining personalisation does not necessarily mean ads will stop.
+Advertising is available only in the modern Android app, which integrates Google Mobile Ads and Google's consent tools. The web version, Android Legacy and iOS do not display advertising. When ads are served, Google and its partners may process advertising identifiers, cookies, IP addresses, device information and ad impressions or interactions to deliver and measure ads, limit repetition, prevent fraud and personalise ads where permitted. Consent choices depend on your region. On modern Android, you can manage available in-app preferences, device privacy and advertising settings and Google's controls. Declining personalisation does not necessarily mean ads will stop.
 
 - [How Google uses data from partner sites and apps](https://policies.google.com/technologies/partner-sites)
 - [Google advertising controls](https://myadcenter.google.com/)
